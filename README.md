@@ -27,7 +27,7 @@ OfferCheck cannot prove that an offer is genuine or fraudulent. Domain age and p
 
 ## Live preview
 
-![ OfferCheck — Internship & Job Offer Safety Checker live application screenshot](assets/offercheck-showcase.png)
+![OfferCheck — Internship & Job Offer Safety Checker live application screenshot](assets/offercheck-showcase.png)
 
 [Open the live application →](https://offercheck-six.vercel.app)
 
@@ -38,7 +38,7 @@ Open the demo and inspect the example scenarios before entering any personal inf
 ## Repository contents
 
 - README.md — project overview, demo instructions, and scope notes.
-- ssets/ — a screenshot captured from the deployed application.
+- assets/ — a screenshot captured from the deployed application.
 
 ## Source and deployment
 
